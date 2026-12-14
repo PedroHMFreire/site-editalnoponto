@@ -113,8 +113,9 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
    <span class="pill">PM-SP Aluno-Soldado 2027 · banca Vunesp</span>
    <h1>35 das 60 questões da prova, explicadas e treinadas sem enrolação</h1>
    <p class="lead"><b>Português e Matemática</b>, as duas matérias que mais pesam na objetiva. Escolha só a apostila ou o <b>kit completo</b>: apostila + caderno de 120 questões inéditas comentadas + plano semana a semana até a prova + revisão de véspera.</p>
-   <a class="cta" href="#oferta">Ver as 2 opções</a>
-   <div class="price-line">Apostila R$ 25 · Kit completo R$ 47 · PDF com acesso imediato</div>
+   <a class="cta buy" href="https://pay.hotmart.com/N108922663W" target="_blank" rel="noopener">Quero a apostila por R$ 25</a>
+   <div class="price-line">PDF com acesso imediato · Pix ou cartão · garantia de 7 dias</div>
+   <div class="price-line"><a href="#oferta" style="color:#fff">Prefere o kit completo com 155 questões? Veja por R$ 47</a></div>
   </div>
   <div class="book">
    <img src="p1.jpg" width="662" height="936" alt="Capa da apostila Português e Matemática Descomplicados">
@@ -258,5 +259,17 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
  <div class="wrap" style="margin-top:10px"><a href="/">Edital no Ponto</a> · o que cai, do jeito que cai</div>
 </footer>
 
+<div class="stickybuy" role="region" aria-label="Comprar">
+ <span><b>Apostila PM-SP</b> R$ 25 · garantia 7 dias</span>
+ <a class="cta buy" href="https://pay.hotmart.com/N108922663W" target="_blank" rel="noopener">Comprar</a>
+</div>
+<style>
+.stickybuy{display:none}
+@media(max-width:860px){
+ .stickybuy{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#14365d;color:#fff;font-size:15px;box-shadow:0 -6px 18px rgba(0,0,0,.25)}
+ .stickybuy .cta{min-height:44px;padding:0 20px;font-size:16px}
+ body{padding-bottom:72px}
+}
+</style>
 </body>
 </html>
