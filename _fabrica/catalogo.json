@@ -1,0 +1,79 @@
+{
+  "hoje_referencia": "2026-12-21",
+  "produtos": [
+    {
+      "slug": "pm-pe",
+      "pagina": "propria",
+      "sigla": "PM-PE",
+      "orgao": "Polícia Militar de Pernambuco",
+      "cargo": "Soldado PM",
+      "ano": 2027,
+      "banca": "Instituto AOCP",
+      "banca_id": "aocp",
+      "uf": "PE",
+      "area": "policia",
+      "nivel": "medio",
+      "prova": "2027-02-21",
+      "titulo": "Kit PM-PE: Português, Lógica, Constitucional e Direitos Humanos",
+      "resumo": "As 4 matérias que valem 40 das 60 questões da prova, com apostila, 100 questões inéditas comentadas e plano de estudo até o dia da prova.",
+      "cobertura": "40 de 60 questões",
+      "questoes": 100,
+      "materias": ["Português", "Raciocínio Lógico", "Direito Constitucional", "Direitos Humanos e Legislação"],
+      "capa": "/img/capa-pm-pe.jpg", "capa_w": 662, "capa_h": 936,
+      "ofertas": [
+        {"nome": "Kit completo", "detalhe": "apostila + 100 questões + plano + revisão", "preco": 47, "checkout": "https://pay.hotmart.com/I109066203B", "destaque": true},
+        {"nome": "Só a apostila", "detalhe": "96 páginas", "preco": 25, "checkout": "https://pay.hotmart.com/M109066178U"}
+      ],
+      "busca": "pm pe policia militar pernambuco soldado aocp portugues raciocinio logico constitucional direitos humanos legislacao"
+    },
+    {
+      "slug": "pm-sp",
+      "pagina": "propria",
+      "sigla": "PM-SP",
+      "orgao": "Polícia Militar do Estado de São Paulo",
+      "cargo": "Aluno-Soldado PM",
+      "ano": 2027,
+      "banca": "Vunesp",
+      "banca_id": "vunesp",
+      "uf": "SP",
+      "area": "policia",
+      "nivel": "medio",
+      "prova": "2027-02-28",
+      "titulo": "Kit PM-SP: Português e Matemática",
+      "resumo": "As 2 matérias que valem 35 das 60 questões da prova, com apostila, 120 questões comentadas e plano de estudo até o dia da prova.",
+      "cobertura": "35 de 60 questões",
+      "questoes": 120,
+      "materias": ["Português", "Matemática"],
+      "capa": "/img/capa-pm-sp.jpg", "capa_w": 662, "capa_h": 936,
+      "ofertas": [
+        {"nome": "Kit completo", "detalhe": "apostila + 120 questões + plano + revisão", "preco": 47, "checkout": "https://pay.hotmart.com/B108934987R?checkoutMode=10", "destaque": true},
+        {"nome": "Só a apostila", "detalhe": "64 páginas + simulado", "preco": 25, "checkout": "https://pay.hotmart.com/N108922663W"}
+      ],
+      "busca": "pm sp policia militar sao paulo soldado aluno-soldado vunesp portugues matematica"
+    },
+    {
+      "slug": "seduc-sp",
+      "pagina": "propria",
+      "sigla": "SEDUC-SP",
+      "orgao": "Secretaria da Educação do Estado de São Paulo",
+      "cargo": "Professor (todas as disciplinas)",
+      "ano": 2027,
+      "banca": "FGV",
+      "banca_id": "fgv",
+      "uf": "SP",
+      "area": "educacao",
+      "nivel": "superior",
+      "prova": "2027-04-25",
+      "titulo": "Gestão de Sala de Aula Descomplicada",
+      "resumo": "As 10 questões comuns a todos os professores, a partir dos 4 livros da bibliografia do edital, com simulado de 24 questões comentadas.",
+      "cobertura": "10 questões comuns a todos",
+      "questoes": 24,
+      "materias": ["Gestão de Sala de Aula"],
+      "capa": "/img/capa-seduc-sp.jpg", "capa_w": 496, "capa_h": 702,
+      "ofertas": [
+        {"nome": "Apostila", "detalhe": "36 páginas + simulado", "preco": 14.90, "checkout": "https://pay.hotmart.com/G108917826H", "destaque": true}
+      ],
+      "busca": "seduc sp professor educacao secretaria da educacao fgv gestao de sala de aula pedagogia docente"
+    }
+  ]
+}

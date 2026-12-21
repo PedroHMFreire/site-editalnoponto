@@ -1,0 +1,64 @@
+{
+  "slug": "modelo-produto",
+  "pagina": "gerada",
+  "noindex": true,
+  "sigla": "PM-PE",
+  "orgao": "Polícia Militar de Pernambuco",
+  "cargo": "Soldado PM",
+  "ano": 2027,
+  "banca": "Instituto AOCP",
+  "banca_id": "aocp",
+  "uf": "PE",
+  "area": "policia",
+  "nivel": "medio",
+  "prova": "2027-02-21",
+  "titulo": "Kit PM-PE: Português, Lógica, Constitucional e Direitos Humanos",
+  "h1": "40 das 60 questões da prova, explicadas e treinadas sem enrolação",
+  "lead": "Português, Raciocínio Lógico, Direito Constitucional e Direitos Humanos e Legislação: quatro das seis matérias da objetiva, com o jeito que a AOCP cobra.",
+  "resumo": "As 4 matérias que valem 40 das 60 questões da prova, com apostila, 100 questões inéditas comentadas e plano de estudo até o dia da prova.",
+  "cobertura_pct": 67,
+  "questoes": 100,
+  "capa": "/pm-pe/p1.jpg", "capa_w": 662, "capa_h": 936,
+  "edital_ref": "Edital nº 001/2026 (Portaria Conjunta SAD/SDS nº 299/2026) e suas retificações",
+  "sem_vinculo": "a Polícia Militar de Pernambuco, o Instituto AOCP ou o Governo do Estado de Pernambuco",
+  "fatos": [["1.250", "vagas de Soldado"], ["R$ 5.617", "soldo inicial"], ["60", "questões objetivas + redação"], ["21/02", "data da prova"]],
+  "distribuicao": [
+    {"materia": "Português", "q": 10, "inclui": true},
+    {"materia": "Raciocínio Lógico", "q": 10, "inclui": true},
+    {"materia": "Constitucional", "q": 10, "inclui": true},
+    {"materia": "Direitos Humanos", "q": 10, "inclui": true},
+    {"materia": "História de PE e Informática", "q": 20, "inclui": false}
+  ],
+  "distribuicao_txt": "A prova objetiva tem 60 questões. Para não ser eliminado, você precisa de pelo menos 30% em cada bloco e nenhuma matéria zerada. Estas quatro matérias somam 40 questões e seguram a sua nota de corte.",
+  "modulos": [
+    ["Português (15 capítulos)", "Interpretação, sentido das palavras, ortografia, classes, sintaxe, coesão, pontuação, concordância, regência, crase e colocação."],
+    ["Raciocínio Lógico (6 capítulos)", "Proposições, negações, argumentos, diagramas, contagem e probabilidade. Todas as contas conferidas por computador."],
+    ["Direito Constitucional (9 capítulos)", "Princípios fundamentais, art. 5º, remédios, direitos sociais e políticos, organização do Estado, Poderes e segurança pública."],
+    ["Direitos Humanos e Legislação", "DUDH, Pacto de San José, ECA, Drogas, Racismo, Tortura, Hediondos, Abuso de Autoridade, Maria da Penha e mais."],
+    ["A lei que vale na prova", "A apostila ensina o texto em vigor na data do edital e avisa, em caixas separadas, o que mudou depois."],
+    ["Como a AOCP cobra", "Em cada assunto, o formato que a banca usou na prova anterior e as pegadinhas mais comuns."]
+  ],
+  "kit": [
+    ["/pm-pe/kit-capa-apostila.jpg", "Apostila", "As quatro matérias em linguagem simples, ligadas item a item ao edital."],
+    ["/pm-pe/kit-capa-caderno.jpg", "Caderno de 100 questões", "Inéditas, no estilo AOCP, com o porquê de cada alternativa."],
+    ["/pm-pe/kit-capa-plano.jpg", "Plano semana a semana", "10 semanas até a prova, com versão de 4 semanas para quem começa tarde."],
+    ["/pm-pe/kit-capa-revisao.jpg", "Revisão de véspera", "Tabelas, prazos e regras que mais caem e o checklist do dia da prova."]
+  ],
+  "amostras": [
+    ["/pm-pe/p35.jpg", "Concordância: regra, exemplo e pegadinha"],
+    ["/pm-pe/p74.jpg", "Constitucional: o texto que vale para o edital"],
+    ["/pm-pe/p87.jpg", "Lei de Tortura: o que a AOCP cobra"],
+    ["/pm-pe/kit-gabarito.jpg", "Gabarito comentado, alternativa por alternativa"]
+  ],
+  "ofertas": [
+    {"nome": "Apostila", "preco": 25, "checkout": "https://pay.hotmart.com/M109066178U",
+     "inclui": ["Apostila em PDF", "As 4 matérias do kit", "Questões rápidas em todos os capítulos"],
+     "nao_inclui": ["Caderno de 100 questões comentadas", "Plano semana a semana", "Revisão de véspera"]},
+    {"nome": "Kit completo", "preco": 47, "checkout": "https://pay.hotmart.com/I109066203B", "destaque": true,
+     "inclui": ["Tudo da apostila", "Caderno de 100 questões inéditas comentadas", "Plano semana a semana até 21/02", "Revisão de véspera e checklist do dia", "Correções enviadas sem custo"]}
+  ],
+  "faq": [
+    ["O material cobre a prova inteira?", "Não. Cobre Português, Raciocínio Lógico, Direito Constitucional e Direitos Humanos e Legislação: 40 das 60 questões. História de Pernambuco, Informática e a redação não estão incluídos; o plano do kit apenas organiza o tempo de estudo delas."],
+    ["As questões são de provas anteriores?", "Não. Todas as questões e os textos são inéditos, escritos no estilo do Instituto AOCP. A prova anterior serve só para mostrar o formato da banca."]
+  ]
+}
