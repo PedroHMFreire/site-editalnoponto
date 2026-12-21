@@ -18,11 +18,29 @@
       "resumo": "As 4 matérias que valem 40 das 60 questões da prova, com apostila, 100 questões inéditas comentadas e plano de estudo até o dia da prova.",
       "cobertura": "40 de 60 questões",
       "questoes": 100,
-      "materias": ["Português", "Raciocínio Lógico", "Direito Constitucional", "Direitos Humanos e Legislação"],
-      "capa": "/img/capa-pm-pe.jpg", "capa_w": 662, "capa_h": 936,
+      "materias": [
+        "Português",
+        "Raciocínio Lógico",
+        "Direito Constitucional",
+        "Direitos Humanos e Legislação"
+      ],
+      "capa": "/img/capa-pm-pe.jpg",
+      "capa_w": 662,
+      "capa_h": 936,
       "ofertas": [
-        {"nome": "Kit completo", "detalhe": "apostila + 100 questões + plano + revisão", "preco": 47, "checkout": "https://pay.hotmart.com/I109066203B", "destaque": true},
-        {"nome": "Só a apostila", "detalhe": "96 páginas", "preco": 25, "checkout": "https://pay.hotmart.com/M109066178U"}
+        {
+          "nome": "Kit completo",
+          "detalhe": "apostila + 100 questões + plano + revisão",
+          "preco": 47,
+          "checkout": "https://pay.hotmart.com/I109066203B",
+          "destaque": true
+        },
+        {
+          "nome": "Só a apostila",
+          "detalhe": "96 páginas",
+          "preco": 25,
+          "checkout": "https://pay.hotmart.com/M109066178U"
+        }
       ],
       "busca": "pm pe policia militar pernambuco soldado aocp portugues raciocinio logico constitucional direitos humanos legislacao"
     },
@@ -43,11 +61,27 @@
       "resumo": "As 2 matérias que valem 35 das 60 questões da prova, com apostila, 120 questões comentadas e plano de estudo até o dia da prova.",
       "cobertura": "35 de 60 questões",
       "questoes": 120,
-      "materias": ["Português", "Matemática"],
-      "capa": "/img/capa-pm-sp.jpg", "capa_w": 662, "capa_h": 936,
+      "materias": [
+        "Português",
+        "Matemática"
+      ],
+      "capa": "/img/capa-pm-sp.jpg",
+      "capa_w": 662,
+      "capa_h": 936,
       "ofertas": [
-        {"nome": "Kit completo", "detalhe": "apostila + 120 questões + plano + revisão", "preco": 47, "checkout": "https://pay.hotmart.com/B108934987R?checkoutMode=10", "destaque": true},
-        {"nome": "Só a apostila", "detalhe": "64 páginas + simulado", "preco": 25, "checkout": "https://pay.hotmart.com/N108922663W"}
+        {
+          "nome": "Kit completo",
+          "detalhe": "apostila + 120 questões + plano + revisão",
+          "preco": 47,
+          "checkout": "https://pay.hotmart.com/B108934987R?checkoutMode=10",
+          "destaque": true
+        },
+        {
+          "nome": "Só a apostila",
+          "detalhe": "64 páginas + simulado",
+          "preco": 25,
+          "checkout": "https://pay.hotmart.com/N108922663W"
+        }
       ],
       "busca": "pm sp policia militar sao paulo soldado aluno-soldado vunesp portugues matematica"
     },
@@ -68,12 +102,320 @@
       "resumo": "As 10 questões comuns a todos os professores, a partir dos 4 livros da bibliografia do edital, com simulado de 24 questões comentadas.",
       "cobertura": "10 questões comuns a todos",
       "questoes": 24,
-      "materias": ["Gestão de Sala de Aula"],
-      "capa": "/img/capa-seduc-sp.jpg", "capa_w": 496, "capa_h": 702,
+      "materias": [
+        "Gestão de Sala de Aula"
+      ],
+      "capa": "/img/capa-seduc-sp.jpg",
+      "capa_w": 496,
+      "capa_h": 702,
       "ofertas": [
-        {"nome": "Apostila", "detalhe": "36 páginas + simulado", "preco": 14.90, "checkout": "https://pay.hotmart.com/G108917826H", "destaque": true}
+        {
+          "nome": "Apostila",
+          "detalhe": "36 páginas + simulado",
+          "preco": 14.9,
+          "checkout": "https://pay.hotmart.com/G108917826H",
+          "destaque": true
+        }
       ],
       "busca": "seduc sp professor educacao secretaria da educacao fgv gestao de sala de aula pedagogia docente"
+    },
+    {
+      "slug": "seap-pe",
+      "pagina": "gerada",
+      "adicionado": "2026-12-21",
+      "sigla": "SEAP-PE",
+      "orgao": "Secretaria de Administração Penitenciária e Ressocialização de Pernambuco",
+      "cargo": "Policial Penal",
+      "ano": 2027,
+      "banca": "Cebraspe",
+      "banca_id": "cebraspe",
+      "uf": "PE",
+      "area": "policia",
+      "nivel": "superior",
+      "prova": "2027-03-21",
+      "titulo": "Apostila SEAP-PE Policial Penal: Conhecimentos Específicos",
+      "h1": "A prova de Conhecimentos Específicos inteira: 40 das 60 questões",
+      "lead": "Direito Administrativo, Constitucional, Penal, Processual Penal, Legislação Especial, Execução Penal (LEP) e Direitos Humanos, do jeito que a Cebraspe cobra, com simulado de 40 questões comentadas.",
+      "resumo": "Toda a P2 de Conhecimentos Específicos (40 das 60 questões): 7 matérias de Direito, LEP e Direitos Humanos, com simulado de 40 questões comentadas.",
+      "cobertura": "40 de 60 questões",
+      "cobertura_pct": 67,
+      "questoes": 40,
+      "materias": [
+        "Direito Administrativo",
+        "Direito Constitucional",
+        "Direito Penal",
+        "Processo Penal",
+        "Legislação Especial",
+        "Execução Penal (LEP)",
+        "Direitos Humanos"
+      ],
+      "capa": "/img/capa-seap-pe.jpg",
+      "capa_w": 662,
+      "capa_h": 936,
+      "edital_ref": "Edital nº 1 do concurso SEAP-PE, de 3/11/2026 (Portaria Conjunta SAD/SEAP nº 320/2026)",
+      "sem_vinculo": "a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco, o Cebraspe ou o Governo do Estado de Pernambuco",
+      "fatos": [
+        [
+          "700",
+          "vagas de Policial Penal"
+        ],
+        [
+          "R$ 5.667",
+          "remuneração inicial (R$ 5.667,92)"
+        ],
+        [
+          "60",
+          "questões objetivas + discursiva"
+        ],
+        [
+          "21/03",
+          "data da prova"
+        ]
+      ],
+      "distribuicao": [
+        {
+          "materia": "P2 Conhecimentos Específicos",
+          "q": 40,
+          "inclui": true
+        },
+        {
+          "materia": "P1 Conhecimentos Gerais (Português, Informática, Legislação estadual e Ética)",
+          "q": 20,
+          "inclui": false
+        }
+      ],
+      "distribuicao_txt": "A prova objetiva tem 60 questões em dois blocos. A P2, de Conhecimentos Específicos, sozinha vale 40: é o bloco que mais pesa na sua nota, e é ele que esta apostila cobre do começo ao fim.",
+      "modulos": [
+        [
+          "Direito Constitucional (20 capítulos)",
+          "Direitos fundamentais, art. 5º, presos e penas, organização do Estado, Poderes, controle de constitucionalidade e segurança pública."
+        ],
+        [
+          "Direito Administrativo (15 capítulos)",
+          "Princípios, atos, poderes, agentes públicos e Lei 8.112, PAD, licitação, contratos, bens públicos, consórcios e PPP."
+        ],
+        [
+          "Direito Penal e Legislação Especial",
+          "Parte geral, crimes contra a pessoa, o patrimônio, a paz e a administração pública, mais Tortura, Drogas, Hediondos, Abuso de Autoridade, Maria da Penha, ECA e outras."
+        ],
+        [
+          "Processo Penal (13 capítulos)",
+          "Inquérito, ação penal e ANPP, prisões, provas, sujeitos do processo, citação, procedimento e habeas corpus."
+        ],
+        [
+          "Execução Penal: LEP inteira",
+          "19 capítulos escritos a partir do texto oficial da LEP: assistência, trabalho, disciplina, RDD, regimes, remição, livramento, Sistema Penitenciário Federal e resoluções do CNPCP."
+        ],
+        [
+          "Direitos Humanos",
+          "Teoria e gerações, DUDH, Regras de Mandela e PNAMPE (mulheres presas e egressas), como pede o edital."
+        ]
+      ],
+      "amostras": [
+        [
+          "/seap-pe/p165.jpg",
+          "LEP: o que mudou em 2026 e vale na prova"
+        ],
+        [
+          "/seap-pe/p184.jpg",
+          "Regimes, progressão e regressão"
+        ],
+        [
+          "/seap-pe/p13.jpg",
+          "Constitucional: presos e penas no art. 5º"
+        ],
+        [
+          "/seap-pe/p229.jpg",
+          "Simulado de 40 questões no estilo Cebraspe"
+        ]
+      ],
+      "ofertas": [
+        {
+          "nome": "Apostila",
+          "preco": 25,
+          "checkout": "https://pay.hotmart.com/M109104641N",
+          "destaque": true,
+          "inclui": [
+            "Apostila em PDF com 236 páginas",
+            "As 7 matérias da P2, ligadas item a item ao edital",
+            "Quadros Fixe, Pegadinha e Como a Cebraspe cobra",
+            "Simulado de 40 questões inéditas comentadas",
+            "Página de revisão de véspera",
+            "Correções enviadas sem custo"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "O material cobre a prova inteira?",
+          "Não. Cobre toda a P2 de Conhecimentos Específicos, que vale 40 das 60 questões. Ficam de fora a P1 (Português, Informática, Legislação estadual e Código de Ética) e a prova discursiva."
+        ],
+        [
+          "A lei mudou depois do edital. E agora?",
+          "O edital cobra a legislação em vigor na data da sua publicação (3/11/2026). A apostila ensina esse texto e mostra em caixas separadas o que mudou depois, como as Emendas Constitucionais 142 e 143."
+        ],
+        [
+          "As questões são de provas anteriores?",
+          "Não. As 40 questões do simulado são inéditas, no estilo da Cebraspe. As provas anteriores do mesmo cargo (SERES-PE 2021 e 2017) serviram para testar se a apostila cobre o que a banca costuma cobrar."
+        ]
+      ],
+      "busca": "seap pe seres policial penal agente penitenciario pernambuco cebraspe lep execucao penal direito penal processo penal direitos humanos"
+    },
+    {
+      "slug": "pc-pe",
+      "pagina": "gerada",
+      "oculto": true,
+      "adicionado": "2026-12-21",
+      "sigla": "PC-PE",
+      "orgao": "Polícia Civil de Pernambuco",
+      "cargo": "Agente de Polícia",
+      "ano": 2027,
+      "banca": "Cebraspe",
+      "banca_id": "cebraspe",
+      "uf": "PE",
+      "area": "policia",
+      "nivel": "superior",
+      "prova": "2027-03-07",
+      "titulo": "Apostila PC-PE Agente: Direito, Português e Raciocínio Lógico",
+      "h1": "Direito, Português e Raciocínio Lógico: o miolo da prova de Agente",
+      "lead": "Noções de Direito Constitucional, Administrativo, Penal e Processual Penal, Língua Portuguesa com redação oficial e Raciocínio Lógico, do jeito que a Cebraspe cobra, com simulado de 30 questões comentadas.",
+      "resumo": "Noções de Direito, Português e Raciocínio Lógico: cerca de 35 das 60 questões no padrão da última prova, com simulado de 30 questões comentadas.",
+      "cobertura": "cerca de 35 de 60 questões",
+      "cobertura_pct": 58,
+      "questoes": 30,
+      "materias": [
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Direito Penal",
+        "Processo Penal",
+        "Língua Portuguesa",
+        "Raciocínio Lógico"
+      ],
+      "capa": "/img/capa-pc-pe.jpg",
+      "capa_w": 662,
+      "capa_h": 936,
+      "edital_ref": "Edital nº 1 do concurso PC-PE, de 2/10/2026, e suas retificações",
+      "sem_vinculo": "a Polícia Civil de Pernambuco, o Cebraspe ou o Governo do Estado de Pernambuco",
+      "fatos": [
+        [
+          "1.200",
+          "vagas de Agente de Polícia"
+        ],
+        [
+          "R$ 5.667",
+          "remuneração inicial (R$ 5.667,92)"
+        ],
+        [
+          "60",
+          "questões objetivas + discursiva"
+        ],
+        [
+          "07/03",
+          "data da prova"
+        ]
+      ],
+      "distribuicao": [
+        {
+          "materia": "Noções de Direito",
+          "q": 16,
+          "inclui": true
+        },
+        {
+          "materia": "Português",
+          "q": 12,
+          "inclui": true
+        },
+        {
+          "materia": "Raciocínio Lógico",
+          "q": 7,
+          "inclui": true
+        },
+        {
+          "materia": "Legislação estadual",
+          "q": 4,
+          "inclui": false
+        },
+        {
+          "materia": "Informática, Contabilidade e Estatística",
+          "q": 21,
+          "inclui": false
+        }
+      ],
+      "distribuicao_txt": "O edital não fixa quantas questões cada matéria terá. Na última prova de Agente (2023), a divisão foi esta: Direito, Português e Raciocínio Lógico somaram cerca de 35 das 60 questões.",
+      "modulos": [
+        [
+          "Direito Constitucional (15 capítulos)",
+          "Princípios, direitos e garantias, remédios, organização do Estado, Poderes, processo legislativo e segurança pública."
+        ],
+        [
+          "Direito Administrativo (11 capítulos)",
+          "Princípios, poderes, atos, agentes públicos, responsabilidade civil do Estado, contratos e terceiro setor."
+        ],
+        [
+          "Direito Penal e leis especiais (20 capítulos)",
+          "Parte geral, concurso de crimes e de pessoas, crimes em espécie com as penas novas de 2026, Tortura, Drogas, Hediondos, Abuso de Autoridade, Maria da Penha e mais."
+        ],
+        [
+          "Processo Penal (7 capítulos)",
+          "Inquérito, juiz das garantias, prisões, cautelares, provas e interceptação."
+        ],
+        [
+          "Língua Portuguesa (18 capítulos)",
+          "Interpretação, gramática no estilo Cebraspe e redação oficial pelo Manual da Presidência."
+        ],
+        [
+          "Raciocínio Lógico (10 capítulos)",
+          "Proposições, argumentos, contagem, probabilidade e matemática básica, com as contas conferidas."
+        ]
+      ],
+      "amostras": [
+        [
+          "/pc-pe/p25.jpg",
+          "Segurança pública (art. 144): o texto que vale para o edital"
+        ],
+        [
+          "/pc-pe/p85.jpg",
+          "Lei de Tortura: o que cai"
+        ],
+        [
+          "/pc-pe/p157.jpg",
+          "Redação oficial: pronomes de tratamento"
+        ],
+        [
+          "/pc-pe/p181.jpg",
+          "Simulado de 30 questões no estilo Cebraspe"
+        ]
+      ],
+      "ofertas": [
+        {
+          "nome": "Apostila",
+          "preco": 25,
+          "checkout": "",
+          "destaque": true,
+          "inclui": [
+            "Apostila em PDF com 188 páginas",
+            "Direito, Português e Raciocínio Lógico, ligados item a item ao edital",
+            "Quadros Fixe, Pegadinha e Como a Cebraspe cobra",
+            "Simulado de 30 questões inéditas comentadas",
+            "Correções enviadas sem custo"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "O material cobre a prova inteira?",
+          "Não. Cobre Noções de Direito (Constitucional, Administrativo, Penal e Processual Penal), Língua Portuguesa e Raciocínio Lógico: cerca de 35 das 60 questões no padrão da última prova. Ficam de fora Legislação estadual, Informática, Contabilidade, Estatística e a prova discursiva."
+        ],
+        [
+          "A lei mudou depois do edital. E agora?",
+          "O edital cobra a legislação em vigor na data da sua publicação (2/10/2026). A apostila ensina esse texto, já com as mudanças de 2025 e 2026 que valem para a prova, como as novas penas de furto, roubo e receptação."
+        ],
+        [
+          "As questões são de provas anteriores?",
+          "Não. As 30 questões do simulado são inéditas, no estilo da Cebraspe. As provas anteriores da banca serviram para testar se a apostila cobre o que costuma cair."
+        ]
+      ],
+      "busca": "pc pe policia civil pernambuco agente de policia cebraspe direito constitucional administrativo penal processo penal portugues raciocinio logico"
     }
   ]
 }

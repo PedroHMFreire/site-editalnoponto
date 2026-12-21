@@ -480,7 +480,7 @@ def escrever(rel, conteudo):
 
 def main():
     cat = json.load(open(os.path.join(FAB, "catalogo.json"), encoding="utf-8"))
-    produtos = cat["produtos"]
+    produtos = [p for p in cat["produtos"] if not p.get("oculto")]
     escrever("index.html", home(produtos, POSTS))
     escrever("metodo/index.html", metodo_page(produtos))
     for p in produtos:
