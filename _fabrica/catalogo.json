@@ -264,8 +264,7 @@
     {
       "slug": "pc-pe",
       "pagina": "gerada",
-      "oculto": true,
-      "adicionado": "2026-12-21",
+      "adicionado": "2026-12-22",
       "sigla": "PC-PE",
       "orgao": "Polícia Civil de Pernambuco",
       "cargo": "Agente de Polícia",
@@ -390,7 +389,7 @@
         {
           "nome": "Apostila",
           "preco": 25,
-          "checkout": "",
+          "checkout": "https://pay.hotmart.com/U109102306W",
           "destaque": true,
           "inclui": [
             "Apostila em PDF com 188 páginas",
@@ -416,6 +415,157 @@
         ]
       ],
       "busca": "pc pe policia civil pernambuco agente de policia cebraspe direito constitucional administrativo penal processo penal portugues raciocinio logico"
+    },
+    {
+      "slug": "tj-sp",
+      "pagina": "gerada",
+      "adicionado": "2026-12-22",
+      "sigla": "TJ-SP",
+      "orgao": "Tribunal de Justiça de São Paulo",
+      "cargo": "Escrevente Técnico Judiciário",
+      "ano": 2027,
+      "banca": "Vunesp",
+      "banca_id": "vunesp",
+      "uf": "SP",
+      "area": "tribunais",
+      "nivel": "medio",
+      "prova": "2027-03-14",
+      "titulo": "Apostila TJ-SP Escrevente: Português e Direito",
+      "h1": "Os dois blocos que eliminam: Português e Direito, do jeito que a Vunesp cobra",
+      "lead": "Todo o Bloco I (Língua Portuguesa) e o Bloco II (Conhecimentos em Direito) nas leis do edital: Penal, Processo Penal, Processo Civil, Constitucional, Estatuto SP e Improbidade, com simulado de 40 questões comentadas.",
+      "resumo": "Português e Direito, os dois blocos eliminatórios: cerca de 41 das 70 questões no padrão da última prova, com simulado de 40 questões comentadas.",
+      "cobertura": "cerca de 41 de 70 questões",
+      "cobertura_pct": 59,
+      "questoes": 40,
+      "materias": [
+        "Língua Portuguesa",
+        "Direito Penal",
+        "Processo Penal",
+        "Processo Civil",
+        "Direito Constitucional",
+        "Direito Administrativo"
+      ],
+      "capa": "/img/capa-tj-sp.jpg",
+      "capa_w": 662,
+      "capa_h": 936,
+      "edital_ref": "Edital de Abertura nº 02/2026 do TJ-SP (Vunesp), de 19/10/2026, e sua retificação",
+      "sem_vinculo": "o Tribunal de Justiça de São Paulo ou a Fundação Vunesp",
+      "fatos": [
+        [
+          "70",
+          "questões objetivas + redação"
+        ],
+        [
+          "16 + 30",
+          "questões nos blocos eliminatórios"
+        ],
+        [
+          "50%",
+          "mínimo em Português e em Direito"
+        ],
+        [
+          "14/03",
+          "data da prova"
+        ]
+      ],
+      "distribuicao": [
+        {
+          "materia": "Português",
+          "q": 16,
+          "inclui": true
+        },
+        {
+          "materia": "Direito (leis do edital)",
+          "q": 25,
+          "inclui": true
+        },
+        {
+          "materia": "Legislação interna do TJ-SP",
+          "q": 5,
+          "inclui": false
+        },
+        {
+          "materia": "Conhecimentos Gerais",
+          "q": 24,
+          "inclui": false
+        }
+      ],
+      "distribuicao_txt": "São 70 questões em três blocos. Português (16) e Direito (30) são eliminatórios: é preciso acertar pelo menos 50% de cada um. Na prova de 2025, a parte de Direito coberta aqui somou 25 das 30 questões; as outras 5 foram de legislação interna do Tribunal.",
+      "modulos": [
+        [
+          "Língua Portuguesa (10 capítulos)",
+          "Interpretação, sentido das palavras, classes, concordância, regência, colocação, crase, pontuação e coesão, todos os 13 itens do Bloco I."
+        ],
+        [
+          "Processo Civil (14 capítulos)",
+          "Os artigos do CPC que o edital pede, de auxiliares da justiça a recursos, mais Juizados Especiais Cíveis e da Fazenda Pública (Leis 9.099 e 12.153)."
+        ],
+        [
+          "Processo Penal (10 capítulos)",
+          "Os artigos do CPP do edital: sujeitos, citação e intimação, procedimentos, Júri, recursos e habeas corpus, mais o Juizado Especial Criminal."
+        ],
+        [
+          "Direito Penal (4 capítulos)",
+          "Os crimes do edital: falsidades e crimes contra a administração pública e a administração da justiça."
+        ],
+        [
+          "Direito Constitucional (6 capítulos)",
+          "Direitos individuais e coletivos, direitos sociais, nacionalidade, servidores públicos (arts. 37 a 41) e o art. 92."
+        ],
+        [
+          "Administrativo (7 capítulos)",
+          "Estatuto dos Funcionários Públicos Civis de SP (Lei 10.261/1968) e Lei de Improbidade, já com as decisões do STF de 2026."
+        ]
+      ],
+      "amostras": [
+        [
+          "/tj-sp/p17.jpg",
+          "Português: como a Vunesp cobra pontuação"
+        ],
+        [
+          "/tj-sp/p65.jpg",
+          "Juizado Especial Criminal (Lei 9.099)"
+        ],
+        [
+          "/tj-sp/p97.jpg",
+          "Recursos no CPC"
+        ],
+        [
+          "/tj-sp/p129.jpg",
+          "Estatuto SP: penalidades e prescrição"
+        ]
+      ],
+      "ofertas": [
+        {
+          "nome": "Apostila",
+          "preco": 25,
+          "checkout": "https://pay.hotmart.com/B109105875R",
+          "destaque": true,
+          "inclui": [
+            "Apostila em PDF com 154 páginas",
+            "Bloco I inteiro e as leis do Bloco II, ligados item a item ao edital",
+            "Quadros Fixe, Pegadinha e Como a Vunesp cobra",
+            "Simulado de 40 questões inéditas comentadas",
+            "Página de revisão de véspera",
+            "Correções enviadas sem custo"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "O material cobre a prova inteira?",
+          "Não. Cobre Português (Bloco I inteiro) e Direito nas leis federais e estaduais do edital: cerca de 41 das 70 questões no padrão de 2025. Ficam de fora a legislação interna do Tribunal (Resoluções, Regimento e Normas da Corregedoria), o Bloco III de Conhecimentos Gerais e a redação."
+        ],
+        [
+          "A lei mudou depois do edital. E agora?",
+          "O edital cobra a legislação vigente na data da sua publicação (19/10/2026). A apostila ensina esse texto e avisa, em quadros \"Novidade posterior ao edital\", o que mudou depois."
+        ],
+        [
+          "As questões são de provas anteriores?",
+          "Não. As 40 questões do simulado são inéditas, no estilo da Vunesp. As provas de Escrevente de 2021 e 2025 serviram para testar se a apostila cobre o que a banca cobra."
+        ]
+      ],
+      "busca": "tj sp tribunal de justica sao paulo escrevente tecnico judiciario vunesp portugues direito processo civil processo penal penal constitucional estatuto 10261 improbidade"
     }
   ]
 }
